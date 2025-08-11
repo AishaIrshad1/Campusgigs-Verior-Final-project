@@ -1,0 +1,26 @@
+[
+  {
+    "id": "m1",
+    "fromId": "u1",
+    "toId": "u1",
+    "serviceId": "s1",
+    "text": "Hi! Is this available by Friday?",
+    "createdAt": "2025-08-01T10:00:00.000Z"
+  },
+  {
+    "fromId": "u1",
+    "toId": "u1",
+    "serviceId": "s1",
+    "text": "Hii",
+    "id": "m2",
+    "createdAt": "2025-08-11T12:42:53.200Z"
+  },
+  {
+    "fromId": "u1",
+    "toId": "u1",
+    "serviceId": "s3",
+    "text": "HII",
+    "id": "m3",
+    "createdAt": "2025-08-11T13:25:38.606Z"
+  }
+]

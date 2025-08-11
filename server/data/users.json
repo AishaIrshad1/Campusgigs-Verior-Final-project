@@ -1,0 +1,36 @@
+[
+  {
+    "id": "u1",
+    "username": "Ayesha Khan",
+    "email": "student@students.muet.edu.pk",
+    "password": "password123",
+    "university": "Mehran University of Engineering & Technology",
+    "bio": "Front-end dev & UI nerd.",
+    "skills": [
+      "React",
+      "Tailwind",
+      "Figma"
+    ],
+    "avatar": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=150&q=80"
+  },
+  {
+    "id": "u2",
+    "email": "student9@students.muet.edu.pk",
+    "password": "password123",
+    "username": "Aisha",
+    "university": "Mehran university jamshoro",
+    "bio": "",
+    "skills": [],
+    "avatar": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=150&q=80"
+  },
+  {
+    "id": "u3",
+    "email": "students@students.muet.edu.pk",
+    "password": "1234567890",
+    "username": "AISHA",
+    "university": "MEHRAN UNIVERSITY JAMSHORO",
+    "bio": "",
+    "skills": [],
+    "avatar": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=150&q=80"
+  }
+]
